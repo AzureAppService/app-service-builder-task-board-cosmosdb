@@ -1,0 +1,17 @@
+{
+  "name": "northstar-task-board-cosmosdb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.9.0",
+    "@azure/identity": "^4.13.0",
+    "express": "^5.2.1"
+  }
+}

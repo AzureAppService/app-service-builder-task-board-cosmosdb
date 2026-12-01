@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar — Team task board</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/board.mjs"></script>
+</head>
+<body>
+  <header class="brandbar">
+    <div class="wrap brand-inner">
+      <strong class="brand"><span class="mark" aria-hidden="true">N</span> Northstar</strong>
+      <span class="brand-section">Team workspace</span>
+      <span id="source" class="source" hidden></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <header class="intro">
+      <div>
+        <p class="eyebrow">PROJECT OPERATIONS</p>
+        <h1>Team task board</h1>
+        <p id="subtitle">Organize work from first idea to finished task.</p>
+      </div>
+      <div class="actions">
+        <button id="refresh" type="button" hidden>Refresh board</button>
+        <button id="add" type="button" class="primary" disabled>+ New task</button>
+      </div>
+    </header>
+    <p id="status" role="status">Loading board…</p>
+    <section id="board" class="board" aria-label="Task columns"></section>
+    <footer>Northstar sample for Azure App Service Builder · Fictional demo data only</footer>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-heading">
+    <form id="task-form">
+      <h2 id="editor-heading">New task</h2>
+      <label>Title <input name="title" maxlength="80" required autofocus></label>
+      <label>Notes <textarea name="notes" rows="3" maxlength="400"></textarea></label>
+      <label>Column <select name="column"></select></label>
+      <p id="form-error" role="alert"></p>
+      <div class="actions">
+        <button id="remove" class="danger" type="button" hidden>Delete task</button>
+        <button id="cancel" type="button">Cancel</button>
+        <button class="primary" type="submit">Save task</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

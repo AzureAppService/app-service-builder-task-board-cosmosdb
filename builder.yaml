@@ -1,0 +1,14 @@
+components:
+  - name: site
+    role: static
+    path: /
+    output: public
+  - name: api
+    role: web
+    path: /api
+    platform: nodejs
+    platformVersion: "24"
+    run:
+      start: HOST=0.0.0.0 node server.mjs
+      port: 8080
+      healthCheckPath: /api/health
