@@ -10,7 +10,7 @@
     "seed": "node scripts/seed.mjs"
   },
   "dependencies": {
-    "@azure/cosmos": "^4.9.0",
+    "@azure/cosmos": "^4.10.3",
     "@azure/identity": "^4.13.0",
     "express": "^5.2.1"
   }
